@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PruebaOpenIddict", "PruebaOpenIddict\PruebaOpenIddict.csproj", "{76C29068-4507-4EE8-9BF7-6CF7F0523E48}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PuebaCoreIdentity", "PuebaCoreIdentity\PuebaCoreIdentity.csproj", "{0902E66F-96A5-450B-BF1C-7E5EB45F106B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76C29068-4507-4EE8-9BF7-6CF7F0523E48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76C29068-4507-4EE8-9BF7-6CF7F0523E48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76C29068-4507-4EE8-9BF7-6CF7F0523E48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76C29068-4507-4EE8-9BF7-6CF7F0523E48}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0902E66F-96A5-450B-BF1C-7E5EB45F106B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0902E66F-96A5-450B-BF1C-7E5EB45F106B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0902E66F-96A5-450B-BF1C-7E5EB45F106B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0902E66F-96A5-450B-BF1C-7E5EB45F106B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FCBD5AC0-DF39-4A93-8433-8D04E909999D}
+	EndGlobalSection
+EndGlobal
