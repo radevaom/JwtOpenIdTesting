@@ -95,6 +95,7 @@ builder.Services.AddOpenIddict()
             OpenIddictConstants.Scopes.Profile,
             "api.gestion.read"
         );
+        options.DisableAccessTokenEncryption();
 
         // (Opcional pero recomendado para pruebas sin JWT/PKCE complejos en frontend por ahora)
         // Permite emitir tokens sin requerir un cliente confidencial (sin secret)
